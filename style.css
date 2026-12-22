@@ -1,0 +1,595 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #292522;
+  background: #fff;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* WADAH KONTEN */
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.topbar {
+  background: #292522;
+  color: #eee;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.topbar__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 32px;
+}
+
+.topbar ul {
+  display: flex;
+  gap: 18px;
+}
+
+.topbar a:hover {
+  color: #e5a15b;
+}
+
+/* =========================================
+   HEADER / NAVBAR
+   ========================================= */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: box-shadow 0.3s;
+}
+
+.header.scrolled {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 70px;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #972525;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav a {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #972525;
+  border-color: #972525;
+}
+
+.header__icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 18px;
+}
+
+.cart-btn {
+  position: relative;
+}
+
+.cart-count {
+  font-size: 10px;
+  background: #972525;
+  color: #fff;
+  border-radius: 50%;
+  width: 17px;
+  height: 17px;
+  display: inline-block;
+  text-align: center;
+  line-height: 17px;
+  vertical-align: top;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+}
+
+/* =========================================
+   TOMBOL
+   ========================================= */
+.btn {
+  display: inline-block;
+  padding: 11px 24px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background 0.2s;
+}
+
+.btn--dark {
+  background: #972525;
+  color: #fff;
+}
+
+.btn--dark:hover {
+  background: #702020;
+}
+
+.btn--small {
+  padding: 9px 18px;
+}
+
+/* =========================================
+   HERO / BANNER UTAMA
+   ========================================= */
+.hero {
+  background: #f5eee6;
+  overflow: hidden;
+}
+
+.hero__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 340px;
+  gap: 30px;
+}
+
+.hero__text {
+  flex: 1;
+}
+
+.hero__small {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8b5d3b;
+  margin-bottom: 10px;
+}
+
+.hero__text h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #492b20;
+  letter-spacing: 0.5px;
+  margin-bottom: 22px;
+}
+
+.hero__img {
+  width: 100%;
+    max-width: 430px;
+    height: 380px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+    background: transparent;
+    mix-blend-mode: multiply;
+}
+
+.hero__img img {
+  height: 340px;
+  object-fit: contain;
+  padding: 15px;
+}
+
+/* =========================================
+   SECTION / JUDUL BAGIAN
+   ========================================= */
+.section {
+  padding: 50px 20px 10px;
+}
+
+.section__title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #492b20;
+}
+
+.section__sub {
+  font-size: 10px;
+  color: #999;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* =========================================
+   GRID PRODUK
+   Cocok untuk class .product dan .product__img
+   ========================================= */
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  height: 400px;
+    width: 400px;
+    margin-bottom: 20%;
+    
+}
+
+.product {
+  position: relative;
+  min-width: 0;
+  
+}
+
+.product__img {
+   height: 8px;
+    width: 8px;
+  position: relative;
+    background: #ffffff;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.product__img img {
+  height: 250px;
+  object-fit: contain;
+  padding: 8px;
+  transition: transform 0.4s;
+}
+
+.product:hover .product__img img {
+  transform: scale(1.06);
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #972525;
+  color: #fff;
+  font-size: 8px;
+  letter-spacing: 1px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.product__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 2px;
+}
+
+.product__name {
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.product__cat {
+  font-size: 10px;
+  color: #999;
+}
+
+.product__price {
+  font-size: 13px;
+  margin-top: 5px;
+  font-weight: 600;
+}
+
+.product__price del {
+  color: #aaa;
+  margin-right: 6px;
+}
+
+.product__price .new {
+  color: #c0392b;
+}
+
+.add-btn {
+  flex-shrink: 0;
+  font-size: 18px;
+  line-height: 1;
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ddd;
+  transition: all 0.2s;
+}
+
+.add-btn:hover {
+  background: #972525;
+  color: #fff;
+  border-color: #972525;
+}
+
+/* =========================================
+   KATEGORI
+   ========================================= */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+ 
+}
+
+.category {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  display: block;
+  background: #f5eee6;
+}
+
+.category img {
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+  background: #f5eee6;
+  transition: transform 0.5s;
+}
+
+.category:hover img {
+  transform: scale(1.08);
+}
+
+.category span {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  background: rgba(70, 35, 25, 0.9);
+  padding: 8px 22px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* =========================================
+   BANNER PROMO
+   ========================================= */
+.sale {
+  margin-top: 40px;
+  background: #f8f1e9;
+  border: 1px solid #eee3d7;
+  padding: 30px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.sale h3 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #492b20;
+}
+
+.sale p {
+  font-size: 10px;
+  color: #777;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.footer {
+  margin-top: 60px;
+  background: #292522;
+  color: #eee;
+  text-align: center;
+  padding: 26px 0;
+  font-size: 12px;
+}
+
+/* =========================================
+   NOTIFIKASI KERANJANG
+   ========================================= */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: #292522;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 12px;
+  opacity: 0;
+  transition: all 0.3s;
+  z-index: 200;
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* =========================================
+   RESPONSIVE / TABLET
+   ========================================= */
+@media (max-width: 900px) {
+  .header__inner {
+    gap: 12px;
+  }
+
+  .nav {
+    gap: 14px;
+  }
+
+  .nav a {
+    font-size: 10px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero__text h1 {
+    font-size: 30px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE / HP
+   ========================================= */
+@media (max-width: 700px) {
+  .header__inner {
+    min-height: 64px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .header__icons {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 14px 20px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .hero__inner {
+    flex-direction: column;
+    padding-top: 30px;
+    gap: 10px;
+  }
+
+  .hero__text {
+    width: 100%;
+  }
+
+  .hero__text h1 {
+    font-size: 28px;
+  }
+
+  .hero__img {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .hero__img img {
+    height: 240px;
+  }
+
+  .section {
+    padding-top: 35px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .product__img img {
+    height: 180px;
+  }
+
+  .product__name {
+    font-size: 10px;
+  }
+
+  .product__price {
+    font-size: 11px;
+  }
+
+  .categories {
+    grid-template-columns: 1fr;
+  }
+
+  .category {
+    height: 260px;
+  }
+
+  .sale {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .topbar ul {
+    display: none;
+  }
+}
